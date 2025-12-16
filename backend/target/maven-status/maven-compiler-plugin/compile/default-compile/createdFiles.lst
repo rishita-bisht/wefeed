@@ -1,0 +1,14 @@
+com\wefeed\controller\AuthController.class
+com\wefeed\repository\FoodDonationRepository.class
+com\wefeed\controller\FoodDonationController$ClaimRequest.class
+com\wefeed\controller\AuthController$LoginResponse.class
+com\wefeed\controller\AuthController$LoginRequest.class
+com\wefeed\model\FoodDonation.class
+com\wefeed\controller\FoodRequestController.class
+com\wefeed\repository\FoodRequestRepository.class
+com\wefeed\controller\FoodDonationController.class
+com\wefeed\model\User.class
+com\wefeed\repository\UserRepository.class
+com\wefeed\controller\FoodRequestController$ApprovalRequest.class
+com\wefeed\model\FoodRequest.class
+com\wefeed\WeFeedApplication.class

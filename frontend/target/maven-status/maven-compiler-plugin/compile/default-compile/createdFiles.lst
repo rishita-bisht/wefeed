@@ -1,0 +1,7 @@
+com\wefeed\ui\LoginScreen.class
+com\wefeed\ui\RegisterScreen.class
+com\wefeed\ui\DonorDashboard.class
+com\wefeed\utils\ApiClient.class
+com\wefeed\ui\EndUserDashboard.class
+com\wefeed\ui\WeFeedApp.class
+com\wefeed\ui\NGODashboard.class
